@@ -1,38 +1,46 @@
 # BlogImages
 
-公众号/博客文章图床，通过 [PicGo](https://picgo.github.io/PicGo-Doc/) 上传管理。
+Public image assets for blog articles and cross-platform publishing, uploaded through PicGo or other repository workflows.
 
-## 目录结构
+## Project conventions
 
-```
-BlogImages/
-├── android/       # Android 技术类
-├── tech/          # 其他技术类
-├── blockchain/    # 区块链
-├── life/          # 个人/杂谈
-└── README.md
-```
+Read [PROJECT_GUIDELINES.md](PROJECT_GUIDELINES.md) before adding, revising, indexing, or organizing images. Existing image paths and files are preserved for compatibility with published links.
 
-每篇文章的图片存放在对应分类下，文件夹命名格式：`YYYY-MM-DD-文章标题简称/`
+New article images use `posts/YYYY/MM/article-slug/image-name.ext`. Dates reflect first archival in Asia/Shanghai time. Shared assets use `shared/<purpose>/`.
 
-## PicGo 配置
-
-| 配置项 | 值 |
-|--------|-----|
-| 仓库 | `visiongem/BlogImages` |
-| 分支 | `master` |
-| 自定义域名 | `https://cdn.jsdelivr.net/gh/visiongem/BlogImages@master` |
-
-## CDN 访问
-
-图片上传后，通过 jsDelivr CDN 访问：
-
-```
-https://cdn.jsdelivr.net/gh/visiongem/BlogImages@master/分类/文章文件夹/图片名
+```text
+posts/2026/12/screenshot-verification/cover.png
+posts/2026/12/screenshot-verification/verification-flow.png
+shared/branding/logo-v1.png
 ```
 
-示例：
+Directory and asset names use lowercase English words separated by hyphens. Article titles may change; published asset paths remain stable.
 
+For the upload procedure and configuration pitfalls, read [PICGO_WORKFLOW.md](PICGO_WORKFLOW.md).
+
+## PicGo configuration
+
+| Setting | Value |
+| --- | --- |
+| Repository | visiongem/BlogImages |
+| Branch | master |
+| Custom domain | https://cdn.jsdelivr.net/gh/visiongem/BlogImages@master |
+| Upload path | posts/YYYY/MM/article-slug/ |
+
+Replace `YYYY`, `MM`, and `article-slug` with actual values before upload. The path above describes the convention; it is not a PicGo template expression. Check the resolved destination before uploading.
+
+## Public image URLs
+
+```text
+https://cdn.jsdelivr.net/gh/visiongem/BlogImages@master/posts/2026/12/screenshot-verification/cover.png
 ```
-https://cdn.jsdelivr.net/gh/visiongem/BlogImages@master/android/2026-06-01-compose-tips/screenshot.png
-```
+
+This is a naming example, not a published asset. Preserve existing links to legacy directories. New documentation does not authorize moving or deleting their images.
+
+## Asset index
+
+Use [IMAGE_INDEX.md](IMAGE_INDEX.md) to find article assets and record new uploads. Legacy assets can be indexed progressively without changing their paths.
+
+## AI-assisted uploads
+
+[AGENTS.md](AGENTS.md) is the assistant entry point. Claude, Cursor, and Copilot entry files reference the same rules. For article tasks, the associated Blog repository contains `docs/IMAGE_PUBLISHING.md`, which covers upload verification and inserting URLs into the intended article. Assistants that do not automatically load project instructions must be explicitly directed to AGENTS.md. Documentation provides instructions; it does not install an uploader or grant credential access.
