@@ -41,7 +41,8 @@ shared/
 
 ## Naming and language
 
-- Write project documentation, directory names, filenames, and metadata field names in English.
+- Keep canonical project rules in English. Chinese translations and reader-facing documentation are welcome; keep translations aligned with the English rules.
+- Use English for directory names, filenames, and metadata field names.
 - Use lowercase ASCII letters, digits, and hyphens for new asset names: `verification-flow.png`.
 - Use descriptive roles such as `cover`, `process`, `comparison`, or `architecture`. Use numbered sequences only when order matters, such as `step-01-login.png`.
 - Avoid spaces, Chinese path names, unexplained abbreviations, and unresolved template placeholders such as `{{date}}`.

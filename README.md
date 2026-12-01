@@ -1,5 +1,7 @@
 # BlogImages
 
+**English** | [简体中文](README.zh-CN.md)
+
 Public image assets for blog articles and cross-platform publishing, uploaded through PicGo or other repository workflows.
 
 ## Project conventions
