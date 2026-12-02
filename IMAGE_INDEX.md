@@ -6,3 +6,6 @@ This index is initially empty; it is not an inventory of all existing assets. Ad
 
 | Article slug | Original title | Asset directory | Files | Notes |
 | --- | --- | --- | --- | --- |
+| exchange-deposit-sweep-architecture | 往交易所充了币，提现时为什么不是从我那个地址发出来的？ | posts/2026/12/exchange-deposit-sweep-architecture/ | cover.jpg; sweep-architecture.jpg | First archived in December 2026 |
+| hardware-wallet-signing-blind-signing | 硬件冷钱包号称「私钥永不触网」，它是怎么完成转账签名的？ | posts/2026/12/hardware-wallet-signing-blind-signing/ | cover.jpg; offline-signing-flow.jpg | First archived in December 2026 |
+| bitcoin-mining-pow-explained | 比特币「挖矿」到底在算什么？自己买台矿机为什么几乎挖不到币？ | posts/2026/12/bitcoin-mining-pow-explained/ | cover.jpg; pow-hashing-loop.jpg | First archived in December 2026 |
