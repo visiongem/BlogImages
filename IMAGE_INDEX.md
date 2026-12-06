@@ -9,3 +9,6 @@ This index is initially empty; it is not an inventory of all existing assets. Ad
 | exchange-deposit-sweep-architecture | 往交易所充了币，提现时为什么不是从我那个地址发出来的？ | posts/2026/12/exchange-deposit-sweep-architecture/ | cover.jpg; sweep-architecture.jpg | First archived in December 2026 |
 | hardware-wallet-signing-blind-signing | 硬件冷钱包号称「私钥永不触网」，它是怎么完成转账签名的？ | posts/2026/12/hardware-wallet-signing-blind-signing/ | cover.jpg; offline-signing-flow.jpg | First archived in December 2026 |
 | bitcoin-mining-pow-explained | 比特币「挖矿」到底在算什么？自己买台矿机为什么几乎挖不到币？ | posts/2026/12/bitcoin-mining-pow-explained/ | cover.jpg; pow-hashing-loop.jpg | First archived in December 2026 |
+| exchange-orderbook-vs-amm | 在交易所挂单买卖，价格到底是谁定出来的？订单簿 vs 链上池子 | posts/2026/12/exchange-orderbook-vs-amm/ | cover.jpg; orderbook-vs-amm.jpg | First archived in December 2026 |
+| hd-wallet-derivation-path | 为什么同一组 12 个助记词，能同时管比特币、以太坊和波场几十条链？ | posts/2026/12/hd-wallet-derivation-path/ | cover.jpg; bip44-derivation-tree.jpg | First archived in December 2026 |
+| mining-pool-payout-mechanism | 几万台矿机一起进矿池挖矿，怎么分钱才不怕有人「划水」或作弊？ | posts/2026/12/mining-pool-payout-mechanism/ | cover.jpg; pool-share-payout.jpg | First archived in December 2026 |
