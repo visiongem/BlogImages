@@ -12,3 +12,4 @@ This index is initially empty; it is not an inventory of all existing assets. Ad
 | exchange-orderbook-vs-amm | 在交易所挂单买卖，价格到底是谁定出来的？订单簿 vs 链上池子 | posts/2026/12/exchange-orderbook-vs-amm/ | cover.jpg; orderbook-vs-amm.jpg | First archived in December 2026 |
 | hd-wallet-derivation-path | 为什么同一组 12 个助记词，能同时管比特币、以太坊和波场几十条链？ | posts/2026/12/hd-wallet-derivation-path/ | cover.jpg; bip44-derivation-tree.jpg | First archived in December 2026 |
 | mining-pool-payout-mechanism | 几万台矿机一起进矿池挖矿，怎么分钱才不怕有人「划水」或作弊？ | posts/2026/12/mining-pool-payout-mechanism/ | cover.jpg; pool-share-payout.jpg | First archived in December 2026 |
+| gemini-live-voice-agent-architecture | 如何用 Gemini Live API 打造实时语音 AI Agent？ | posts/2026/12/gemini-live-voice-agent-architecture/ | cover.jpg; architecture-loop.jpg; barge-in-flow.jpg | First archived in December 2026 |
