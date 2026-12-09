@@ -13,3 +13,6 @@ This index is initially empty; it is not an inventory of all existing assets. Ad
 | hd-wallet-derivation-path | 为什么同一组 12 个助记词，能同时管比特币、以太坊和波场几十条链？ | posts/2026/12/hd-wallet-derivation-path/ | cover.jpg; bip44-derivation-tree.jpg | First archived in December 2026 |
 | mining-pool-payout-mechanism | 几万台矿机一起进矿池挖矿，怎么分钱才不怕有人「划水」或作弊？ | posts/2026/12/mining-pool-payout-mechanism/ | cover.jpg; pool-share-payout.jpg | First archived in December 2026 |
 | gemini-live-voice-agent-architecture | 如何用 Gemini Live API 打造实时语音 AI Agent？ | posts/2026/12/gemini-live-voice-agent-architecture/ | cover.jpg; architecture-loop.jpg; barge-in-flow.jpg | First archived in December 2026 |
+| usdt-fake-staking-mining-scam | USDT放自己钱包生息？拆解链上假挖矿 | posts/2026/12/usdt-fake-staking-mining-scam/ | cover.jpg; fake-mining-approve-trap.jpg | First archived in December 2026 |
+| usdt-trc20-fee-energy-scam | 转USDT手续费好几美元？租能量靠谱吗？ | posts/2026/12/usdt-trc20-fee-energy-scam/ | cover.jpg; tron-energy-cost-vs-scam.jpg | First archived in December 2026 |
+| usdt-watch-only-wallet-scam | 钱包里真有几万USDT，为何转不出去？ | posts/2026/12/usdt-watch-only-wallet-scam/ | cover.jpg; watch-only-vs-real-wallet.jpg | First archived in December 2026 |
