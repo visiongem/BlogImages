@@ -17,3 +17,4 @@ This index is initially empty; it is not an inventory of all existing assets. Ad
 | usdt-trc20-fee-energy-scam | 转USDT手续费好几美元？租能量靠谱吗？ | posts/2026/12/usdt-trc20-fee-energy-scam/ | cover.jpg; tron-energy-cost-vs-scam.jpg | First archived in December 2026 |
 | usdt-watch-only-wallet-scam | 钱包里真有几万USDT，为何转不出去？ | posts/2026/12/usdt-watch-only-wallet-scam/ | cover.jpg; watch-only-vs-real-wallet.jpg | First archived in December 2026 |
 | ai-indie-app-idea-validation | AI 时代做独立 App，怎么挑出靠谱点子 | posts/2026/12/ai-indie-app-idea-validation/ | cover.jpg; idea-validation-funnel.jpg; video-editor-pipeline.jpg | First archived in December 2026 |
+| ai-project-breakdown-dependency-graph | 写代码前用 AI 拆项目：从想法到任务图 | posts/2026/12/ai-project-breakdown-dependency-graph/ | cover.jpg; hybrid-render-architecture.jpg; mvp-scope-and-waves.jpg | First archived in December 2026 |
