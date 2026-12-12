@@ -19,3 +19,6 @@ This index is initially empty; it is not an inventory of all existing assets. Ad
 | ai-indie-app-idea-validation | AI 时代做独立 App，怎么挑出靠谱点子 | posts/2026/12/ai-indie-app-idea-validation/ | cover.jpg; idea-validation-funnel.jpg; video-editor-pipeline.jpg | First archived in December 2026 |
 | ai-project-breakdown-dependency-graph | 写代码前用 AI 拆项目：从想法到任务图 | posts/2026/12/ai-project-breakdown-dependency-graph/ | cover.jpg; hybrid-render-architecture.jpg; mvp-scope-and-waves.jpg | First archived in December 2026 |
 | google-flow-guide | Google Flow 上手与额度指南 | posts/2026/12/google-flow-guide/ | home-dashboard.png; account-pro-credits.png; image-mode-settings.png; video-mode-settings.png; video-frames-composer.png; characters-panel.png; scenebuilder-editor.png; tools-templates.png | First archived in December 2026 |
+| `posts/2026/12/ai-harness-crash-course/cover.jpg` | AI Harness 速成：四大核心模块（封面图） | `content/posts/ai-harness-crash-course.md` | 2026-12-12 |
+| `posts/2026/12/ai-harness-crash-course/harness-loop-and-memory.jpg` | AI Harness 执行闭环与三层记忆分工图 | `content/posts/ai-harness-crash-course.md` | 2026-12-12 |
+| `posts/2026/12/ai-harness-crash-course/workflow-security-eval.jpg` | 执行流编排、安全防线与三层评估体系图 | `content/posts/ai-harness-crash-course.md` | 2026-12-12 |
