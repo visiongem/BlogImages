@@ -22,3 +22,7 @@ This index is initially empty; it is not an inventory of all existing assets. Ad
 | `posts/2026/12/ai-harness-crash-course/cover.jpg` | AI Harness 速成：四大核心模块（封面图） | `content/posts/ai-harness-crash-course.md` | 2026-12-12 |
 | `posts/2026/12/ai-harness-crash-course/harness-loop-and-memory.jpg` | AI Harness 执行闭环与三层记忆分工图 | `content/posts/ai-harness-crash-course.md` | 2026-12-12 |
 | `posts/2026/12/ai-harness-crash-course/workflow-security-eval.jpg` | 执行流编排、安全防线与三层评估体系图 | `content/posts/ai-harness-crash-course.md` | 2026-12-12 |
+| ai-video-15-approaches-guide | AI 做视频全景：15 种技术路线与选型 | posts/2026/12/ai-video-15-approaches-guide/ | cover.jpg; three-roles-map.jpg; selection-matrix.jpg | First archived in December 2026 |
+| ai-code-driven-animation-guide | 不用视频模型，AI 写代码也能做动画 | posts/2026/12/ai-code-driven-animation-guide/ | cover.jpg; five-demos-showcase.jpg; code-video-pipeline.jpg | First archived in December 2026 |
+| ai-english-animation-pipeline | AI 英语动画实战：角色复用与流水线 | posts/2026/12/ai-english-animation-pipeline/ | cover.jpg; dual-scene-reuse.jpg; production-pipeline.jpg | First archived in December 2026 |
+| ai-code-3d-shader-video-guide | AI 代码生成 3D 与着色器视频 | posts/2026/12/ai-code-3d-shader-video-guide/ | cover.jpg; webgl-shader-demos.jpg; three-engines-workflow.jpg | First archived in December 2026 |
