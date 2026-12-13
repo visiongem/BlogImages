@@ -29,3 +29,4 @@ This index is initially empty; it is not an inventory of all existing assets. Ad
 | usdt-transfer-stuck-speedup-cancel | 转USDT一直卡在确认中，能取消吗？ | posts/2026/12/usdt-transfer-stuck-speedup-cancel/ | cover.jpg; nonce-replace-speedup-cancel.jpg | First archived in December 2026 |
 | exchange-deposit-memo-tag | 充币漏填了备注Memo，币就找不回了吗？ | posts/2026/12/exchange-deposit-memo-tag/ | cover.jpg; shared-address-memo-routing.jpg | First archived in December 2026 |
 | usdt-cross-chain-bridge-risks | 不同链的USDT互转，跨链桥安全吗？ | posts/2026/12/usdt-cross-chain-bridge-risks/ | cover.jpg; cross-chain-bridge-mechanics.jpg | First archived in December 2026 |
+| tidal-engine | Astra太强了，一句话喷出科幻大片 | posts/2026/12/tidal-engine/ | cover.jpg; sequence.gif; plate-detail.jpg; flux-core.jpg; ignition-timing.jpg | First archived in December 2026 |
