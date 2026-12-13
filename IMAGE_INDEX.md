@@ -26,3 +26,6 @@ This index is initially empty; it is not an inventory of all existing assets. Ad
 | ai-code-driven-animation-guide | 不用视频模型，AI 写代码也能做动画 | posts/2026/12/ai-code-driven-animation-guide/ | cover.jpg; five-demos-showcase.jpg; code-video-pipeline.jpg | First archived in December 2026 |
 | ai-english-animation-pipeline | AI 英语动画实战：角色复用与流水线 | posts/2026/12/ai-english-animation-pipeline/ | cover.jpg; dual-scene-reuse.jpg; production-pipeline.jpg | First archived in December 2026 |
 | ai-code-3d-shader-video-guide | AI 代码生成 3D 与着色器视频 | posts/2026/12/ai-code-3d-shader-video-guide/ | cover.jpg; webgl-shader-demos.jpg; three-engines-workflow.jpg | First archived in December 2026 |
+| usdt-transfer-stuck-speedup-cancel | 转USDT一直卡在确认中，能取消吗？ | posts/2026/12/usdt-transfer-stuck-speedup-cancel/ | cover.jpg; nonce-replace-speedup-cancel.jpg | First archived in December 2026 |
+| exchange-deposit-memo-tag | 充币漏填了备注Memo，币就找不回了吗？ | posts/2026/12/exchange-deposit-memo-tag/ | cover.jpg; shared-address-memo-routing.jpg | First archived in December 2026 |
+| usdt-cross-chain-bridge-risks | 不同链的USDT互转，跨链桥安全吗？ | posts/2026/12/usdt-cross-chain-bridge-risks/ | cover.jpg; cross-chain-bridge-mechanics.jpg | First archived in December 2026 |
