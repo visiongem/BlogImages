@@ -30,3 +30,6 @@ This index is initially empty; it is not an inventory of all existing assets. Ad
 | exchange-deposit-memo-tag | 充币漏填了备注Memo，币就找不回了吗？ | posts/2026/12/exchange-deposit-memo-tag/ | cover.jpg; shared-address-memo-routing.jpg | First archived in December 2026 |
 | usdt-cross-chain-bridge-risks | 不同链的USDT互转，跨链桥安全吗？ | posts/2026/12/usdt-cross-chain-bridge-risks/ | cover.jpg; cross-chain-bridge-mechanics.jpg | First archived in December 2026 |
 | tidal-engine | Astra太强了，一句话喷出科幻大片 | posts/2026/12/tidal-engine/ | cover.jpg; sequence.gif; plate-detail.jpg; flux-core.jpg; ignition-timing.jpg | First archived in December 2026 |
+| usdt-revoke-approval-guide | 钱包授权太多不安全？怎么检查和取消？ | posts/2026/12/usdt-revoke-approval-guide/ | cover.jpg; revoke-approval-steps-vs-phishing.jpg | First archived in December 2026 |
+| usdt-vs-usdc-safety-difference | USDT和USDC都值1美元，有啥区别？ | posts/2026/12/usdt-vs-usdc-safety-difference/ | cover.jpg; usdt-vs-usdc-comparison.jpg | First archived in December 2026 |
+| usdt-wrong-address-recovery-truth | USDT转错地址了，找客服能追回吗？ | posts/2026/12/usdt-wrong-address-recovery-truth/ | cover.jpg; wrong-address-3-outcomes.jpg | First archived in December 2026 |
