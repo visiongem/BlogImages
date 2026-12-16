@@ -33,4 +33,4 @@ This index is initially empty; it is not an inventory of all existing assets. Ad
 | usdt-revoke-approval-guide | 钱包授权太多不安全？怎么检查和取消？ | posts/2026/12/usdt-revoke-approval-guide/ | cover.jpg; revoke-approval-steps-vs-phishing.jpg | First archived in December 2026 |
 | usdt-vs-usdc-safety-difference | USDT和USDC都值1美元，有啥区别？ | posts/2026/12/usdt-vs-usdc-safety-difference/ | cover.jpg; usdt-vs-usdc-comparison.jpg | First archived in December 2026 |
 | usdt-wrong-address-recovery-truth | USDT转错地址了，找客服能追回吗？ | posts/2026/12/usdt-wrong-address-recovery-truth/ | cover.jpg; wrong-address-3-outcomes.jpg | First archived in December 2026 |
-| sishi-shika-courtyard | 我在微信里造了座会换季的小院 | posts/2026/12/sishi-shika-courtyard/ | cover.jpg; cover-daylight.jpg; spring-cards.jpg; winter-pair.jpg; mini-program.png | First archived in December 2026. WeChat article for 四时拾卡 1.0.0. |
+| sishi-shika-courtyard | 我在微信里造了座会换季的小院 | posts/2026/12/sishi-shika-courtyard/ | cover.jpg; cover-daylight.jpg; spring-cards.jpg; winter-pair.jpg; mini-program.png; mini-program-v2.png | First archived in December 2026. WeChat article for 四时拾卡 1.0.0. The v2 code uses the sparrow avatar. |
