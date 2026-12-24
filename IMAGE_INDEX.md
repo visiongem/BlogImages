@@ -48,3 +48,4 @@ This index is initially empty; it is not an inventory of all existing assets. Ad
 | wallet-permit-phishing-signature | 没花手续费也能被盗币？小心离线签名 | posts/2026/12/wallet-permit-phishing-signature/ | cover.jpg; permit-signature-check.jpg | First archived in December 2026 |
 | usdt-wallet-segregation-strategy | USDT放一个钱包危险吗？新手分层隔离法 | posts/2026/12/usdt-wallet-segregation-strategy/ | cover.jpg; three-tier-wallet-isolation.jpg | First archived in December 2026 |
 | sparrow-seasons-two-banks | 我换了对岸那盏灯，小雀低下了头 | posts/2026/12/sparrow-seasons-two-banks/ | cover.jpg; snow-lamp-and-plum.png; swap-right-bank.png; two-lamps-in-moonlight.png; lotus-leaf-tea.png; mini-program-code.png | 小雀的四季 1.5.0 update diary. WeChat cover, four walkthroughs and mini program code. |
+| brain-lab-nine-users | 你和妈妈，哪一年加起来100岁？ | posts/2026/12/brain-lab-nine-users/ | birthday.png; milk.png; report.png | WeChat article. Original Brain Lab posters and sample life report. |
