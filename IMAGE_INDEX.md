@@ -52,3 +52,9 @@ This index is initially empty; it is not an inventory of all existing assets. Ad
 | sparrow-seasons-sunset | 下次有人给你发晚霞，试试这样回 | posts/2026/12/sparrow-seasons-sunset/ | cover.jpg; west-window.jpg; window-to-lantern.png; sunset-postcard.png; blue-rim.png; mini-program-code.png | 小雀的四季 photo color feature. Illustrated cover, sample sunset, two color walkthroughs, rendered postcard and mini program code. |
 | brain-lab-takeout | 你一年的外卖盒，能叠到几楼？ | posts/2026/12/brain-lab-takeout/ | cover.jpg; box.png; noodle.png; video.png | WeChat article. Illustrated cover and three Brain Lab calculation posters. |
 | sparrow-seasons-letter | 这封信只走七天，却能寄到明年 | posts/2026/12/sparrow-seasons-letter/ | cover.jpg; write-letter.png; open-letter.png; mini-program-code.png | 小雀的四季 post office. WeChat cover, two letter walkthroughs and mini program code. |
+| hardware-wallet-supply-chain-scam | 买二手硬件冷钱包安全吗？小心被做手脚 | posts/2026/12/hardware-wallet-supply-chain-scam/ | cover.jpg; hardware-wallet-check-flow.jpg | First archived in December 2026 |
+| usdt-qr-code-scam-traps | 扫码就能收付USDT？小心二维码里的坑 | posts/2026/12/usdt-qr-code-scam-traps/ | cover.jpg; qr-code-4-payloads.jpg | First archived in December 2026 |
+| wallet-screen-sharing-scam | 教操作钱包要开屏幕共享？千万别答应 | posts/2026/12/wallet-screen-sharing-scam/ | cover.jpg; screen-sharing-4-risks.jpg | First archived in December 2026 |
+| sell-old-phone-wallet-cleanup | 换手机卖旧机，钱包怎么清理才安全？ | posts/2026/12/sell-old-phone-wallet-cleanup/ | cover.jpg; old-phone-cleanup-steps.jpg | First archived in December 2026 |
+| browser-extension-wallet-risks | 电脑用钱包插件安全吗？避开这4个坑 | posts/2026/12/browser-extension-wallet-risks/ | cover.jpg; browser-wallet-defense.jpg | First archived in December 2026 |
+| crypto-2fa-sms-vs-authenticator | 短信验证码够安全吗？聊聊2FA防盗 | posts/2026/12/crypto-2fa-sms-vs-authenticator/ | cover.jpg; 2fa-security-tiers.jpg | First archived in December 2026 |
