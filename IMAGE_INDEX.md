@@ -58,3 +58,4 @@ This index is initially empty; it is not an inventory of all existing assets. Ad
 | sell-old-phone-wallet-cleanup | 换手机卖旧机，钱包怎么清理才安全？ | posts/2026/12/sell-old-phone-wallet-cleanup/ | cover.jpg; old-phone-cleanup-steps.jpg | First archived in December 2026 |
 | browser-extension-wallet-risks | 电脑用钱包插件安全吗？避开这4个坑 | posts/2026/12/browser-extension-wallet-risks/ | cover.jpg; browser-wallet-defense.jpg | First archived in December 2026 |
 | crypto-2fa-sms-vs-authenticator | 短信验证码够安全吗？聊聊2FA防盗 | posts/2026/12/crypto-2fa-sms-vs-authenticator/ | cover.jpg; 2fa-security-tiers.jpg | First archived in December 2026 |
+| android-profiler-ai-workflow | Android 卡顿排查：把Trace交给AI分析 | posts/2026/12/android-profiler-ai-workflow/ | cover.jpg; workflow-steps.png; profileable-vs-debuggable.png | First archived in December 2026 |
