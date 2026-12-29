@@ -60,3 +60,4 @@ This index is initially empty; it is not an inventory of all existing assets. Ad
 | crypto-2fa-sms-vs-authenticator | 短信验证码够安全吗？聊聊2FA防盗 | posts/2026/12/crypto-2fa-sms-vs-authenticator/ | cover.jpg; 2fa-security-tiers.jpg | First archived in December 2026 |
 | android-profiler-ai-workflow | Android 卡顿排查：把Trace交给AI分析 | posts/2026/12/android-profiler-ai-workflow/ | cover.jpg; workflow-steps.png; profileable-vs-debuggable.png | First archived in December 2026 |
 | brain-lab-breaktime | 每天摸鱼10分钟，年底能攒几天？ | posts/2026/12/brain-lab-breaktime/ | cover.jpg; breaktime.png; lights.png; commute.png | WeChat article. Illustrated cover and three Brain Lab time estimates. |
+| sparrow-seasons-new-year | 跨年想找老朋友，第一句发什么？ | posts/2026/12/sparrow-seasons-new-year/ | cover.jpg; watermelon.png; mini-program-code.png; cat.png; tea.png | 小雀的四季 New Year postcards. WeChat cover, three sample postcards and mini program code. |
