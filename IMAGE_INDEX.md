@@ -61,3 +61,4 @@ This index is initially empty; it is not an inventory of all existing assets. Ad
 | android-profiler-ai-workflow | Android 卡顿排查：把Trace交给AI分析 | posts/2026/12/android-profiler-ai-workflow/ | cover.jpg; workflow-steps.png; profileable-vs-debuggable.png | First archived in December 2026 |
 | brain-lab-breaktime | 每天摸鱼10分钟，年底能攒几天？ | posts/2026/12/brain-lab-breaktime/ | cover.jpg; breaktime.png; lights.png; commute.png | WeChat article. Illustrated cover and three Brain Lab time estimates. |
 | sparrow-seasons-new-year | 跨年想找老朋友，第一句发什么？ | posts/2026/12/sparrow-seasons-new-year/ | cover.jpg; watermelon.png; mini-program-code.png; cat.png; tea.png | 小雀的四季 New Year postcards. WeChat cover, three sample postcards and mini program code. |
+| ai-learning-map-from-llm-to-agent | AI 入门全图：从大模型到 Agent | posts/2026/12/ai-learning-map-from-llm-to-agent/ | cover.png; from-prompt-to-agent.png; ai-industry-three-layers.png | First archived in December 2026 |
